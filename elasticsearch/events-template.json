@@ -1,0 +1,21 @@
+{
+  "index_patterns": ["siem-events-*"],
+  "template": {
+    "mappings": {
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "event.id": { "type": "keyword" },
+        "event.category": { "type": "keyword" },
+        "event.action": { "type": "keyword" },
+        "event.outcome": { "type": "keyword" },
+        "event.risk_score": { "type": "integer" },
+        "source.ip": { "type": "ip" },
+        "destination.ip": { "type": "ip" },
+        "user.name": { "type": "keyword" },
+        "host.name": { "type": "keyword" },
+        "observer.type": { "type": "keyword" },
+        "message": { "type": "text" }
+      }
+    }
+  }
+}
